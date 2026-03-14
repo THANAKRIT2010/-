@@ -1,0 +1,1175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="LYNEXILS WEBSITE - ยินดีต้อนรับ">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.lynexils.site/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:image" content="https://img5.pic.in.th/file/secure-sv1/-1-Photoroom2aca0a77a4e6d5bc.png">
+    <meta property="og:image:secure_url" content="https://img5.pic.in.th/file/secure-sv1/-1-Photoroom2aca0a77a4e6d5bc.png">
+    <meta name="twitter:image" content="https://img5.pic.in.th/file/secure-sv1/-1-Photoroom2aca0a77a4e6d5bc.png">
+    <meta property="og:description" content="LYNEXILS บริการปล่อยเช่าเว็บไซต์ราคาถูก เริ่มต้นเเค่ 29 บาท!!">
+    <title>LYNEXILS WEBSITE</title>
+    <link rel="shortcut icon" href="https://img5.pic.in.th/file/secure-sv1/-1-Photoroom2aca0a77a4e6d5bc.png" type="image/png" sizes="16x16">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://kit-pro.fontawesome.com/releases/v6.4.0/css/pro.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&family=Orbitron:wght@700&display=swap");
+
+        :root {
+            --main: #007bff;
+            --sub: #0088ff;
+            --glow: #007bff80;
+            --bg-body: #f8f9fa;
+            --bg-card: #ffffff;
+            --bg-navbar: #ffffff;
+            --text-color: #374151;
+            --text-muted: #6b7280;
+            --border-color: #e2e8f0;
+        }
+
+        body[data-theme="dark"] {
+            --bg-body: #0a0a0a;
+            --bg-card: #1a1a1a;
+            --bg-navbar: #1a1a1a;
+            --text-color: #f3f4f6;
+            --text-muted: #9ca3af;
+            --border-color: #374151;
+        }
+
+        .corner-logo-box {
+            position: fixed;
+            top: 15px;
+            left: 15px;
+            z-index: 1031;
+            background-color: var(--bg-card);
+            border: 1px solid var(--main);
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+            padding: 10px 16px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .corner-logo-img {
+            height: 78px;
+            width: auto;
+            object-fit: contain;
+            display: block;
+        }
+        @media (max-width: 1199px) {
+            .corner-logo-img {
+                height: 62px;
+            }
+            .corner-logo-box {
+                top: 10px;
+                left: 10px;
+                padding: 8px 12px;
+            }
+        }
+        @media (max-width: 575px) {
+            .corner-logo-img {
+                height: 52px;
+            }
+            .corner-logo-box {
+                top: 8px;
+                left: 8px;
+                padding: 6px 10px;
+            }
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            font-family: "Kanit", sans-serif;
+            background-image: linear-gradient(to top, white, transparent 120%), url(https://img5.pic.in.th/file/secure-sv1/-31ee9dd178c13e926.png);            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+            overflow-x: hidden;
+            color: #fff;
+        }
+
+        /* Animated Background Mesh - DISABLED as per user request */
+        .bg-mesh {
+            display: none;
+        }
+
+        @keyframes meshMove {
+            0% { transform: scale(1) translate(0, 0); }
+            100% { transform: scale(1.2) translate(5%, 5%); }
+        }
+
+        /* Hero Section */
+        .hero-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+        }
+
+        .glass-card {
+            background: rgba(0, 0, 0, 0.4); /* Transparent black for contrast */
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 40px;
+            padding: 60px 40px;
+            text-align: center;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-card::before {
+            display: none; /* Removed the rotating border as per 'original' look request */
+        }
+
+        @keyframes rotate {
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Jopa Music Controller Style */
+        :root {
+            --music-bg: rgba(15, 15, 15, 0.85);
+            --music-accent: var(--main);
+            --music-text: #ffffff;
+        }
+        .jopa-music-container {
+            position: fixed;
+            right: 2rem;
+            bottom: 2rem;
+            z-index: 9999999;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .jopa-music-container.music-hidden {
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(10px);
+        }
+        .jopa-music-container.minimized {
+            width: auto;
+            height: auto;
+            padding: 0;
+            cursor: pointer;
+        }
+        .jopa-music-container.minimized .jopa-music-card {
+            padding: 8px;
+            width: auto;
+            height: auto;
+            border-radius: 15px;
+            background: var(--music-bg);
+            border: 1px solid var(--music-accent);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+            gap: 10px;
+        }
+        .jopa-music-container.minimized .jopa-music-info,
+        .jopa-music-container.minimized .jopa-music-controls,
+        .jopa-music-container.minimized .jopa-music-toggle {
+            display: none;
+        }
+        .jopa-music-container.minimized .jopa-music-disk {
+            width: 35px;
+            height: 35px;
+            margin: 0;
+        }
+        .jopa-music-container.minimized .jopa-music-card::after {
+            content: 'MUSIC';
+            color: var(--music-text);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-right: 5px;
+        }
+        .jopa-music-card {
+            background: rgba(255, 255, 255, 0.16);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 18px;
+            padding: 14px 18px 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+            overflow: hidden;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .jopa-music-disk {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #222, #444);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            animation: rotate_disk 3s linear infinite;
+            animation-play-state: paused;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            flex-shrink: 0;
+        }
+        .jopa-music-container.playing .jopa-music-disk,
+        .jopa-music-container.minimized .jopa-music-disk {
+            animation-play-state: running;
+        }
+        .jopa-music-disk::after {
+            content: '';
+            width: 12px;
+            height: 12px;
+            background: #111;
+            border-radius: 50%;
+            border: 2px solid rgba(255,255,255,0.1);
+        }
+        @keyframes rotate_disk {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .jopa-music-info {
+            display: flex;
+            flex-direction: column;
+            width: 170px;
+        }
+        .jopa-music-title {
+            color: #0f172a;
+            font-size: 0.9rem;
+            font-weight: 700;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .jopa-music-status {
+            color: #475569;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .jopa-music-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .jopa-music-btn {
+            background: none;
+            border: none;
+            color: #0f172a;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .jopa-music-btn:hover {
+            background: rgba(15, 23, 42, 0.08);
+            color: var(--music-accent);
+        }
+        .jopa-music-btn.play-pause {
+            background: var(--music-accent);
+            color: #000;
+            font-size: 1rem;
+        }
+        .jopa-music-btn.play-pause:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px var(--music-accent);
+        }
+        .jopa-music-volume-wrap {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(15, 23, 42, 0.06);
+            padding: 2px 10px 2px 2px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            margin-left: 5px;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+        }
+        .jopa-music-volume-wrap:hover {
+            background: rgba(15, 23, 42, 0.1);
+        }
+        .jopa-music-volume-slider {
+            width: 90px;
+            overflow: hidden;
+            transition: width 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+        .jopa-music-volume-wrap:hover .jopa-music-volume-slider {
+            width: 90px;
+        }
+        .jopa-music-volume-slider input {
+            -webkit-appearance: none;
+            width: 90px;
+            height: 6px;
+            background: rgba(15, 23, 42, 0.25);
+            border-radius: 5px;
+            outline: none;
+            cursor: pointer;
+            margin: 0;
+        }
+        .jopa-music-volume-slider input::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 14px;
+            height: 14px;
+            background: var(--music-accent);
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 0 10px var(--music-accent);
+        }
+        .jopa-music-toggle {
+            position: absolute;
+            right: 12px;
+            bottom: 10px;
+            font-size: 0.7rem;
+            opacity: 0.3;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+        .jopa-music-card:hover .jopa-music-toggle {
+            opacity: 0.8;
+        }
+        .jopa-music-close {
+            position: absolute;
+            right: 10px;
+            top: 8px;
+            width: 30px;
+            height: 30px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            background: transparent;
+            color: #0f172a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            cursor: pointer;
+            opacity: 0.7;
+            transition: all 0.2s ease;
+        }
+        .jopa-music-close:hover {
+            opacity: 1;
+            color: var(--music-accent);
+            border-color: var(--music-accent);
+        }
+        .jopa-music-open {
+            position: fixed;
+            right: 2rem;
+            bottom: 2rem;
+            z-index: 9999999;
+            display: none;
+        }
+        .jopa-music-open.show {
+            display: block;
+        }
+        .jopa-music-open-btn {
+            background: transparent;
+            border: 1.5px solid var(--music-accent);
+            color: var(--music-accent);
+            border-radius: 14px;
+            padding: 10px 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+        }
+        .jopa-music-open-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .jopa-music-container {
+                right: 1rem;
+                bottom: 90px;
+            }
+            .jopa-music-info {
+                width: 120px;
+            }
+            .jopa-music-open {
+                right: 1rem;
+                bottom: 90px;
+            }
+        }
+        @media (max-width: 480px) {
+            .jopa-music-card {
+                padding: 12px 14px 10px;
+                gap: 10px;
+                flex-wrap: wrap;
+            }
+            .jopa-music-info {
+                width: 100%;
+            }
+            .jopa-music-controls {
+                width: 100%;
+                justify-content: space-between;
+            }
+            .jopa-music-volume-slider {
+                width: 70px;
+            }
+            .jopa-music-volume-slider input {
+                width: 70px;
+            }
+            .jopa-music-open-btn {
+                padding: 8px 12px;
+                font-size: 0.85rem;
+            }
+        }
+
+        .logo-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+
+        .logo-img {
+            width: 220px;
+            filter: drop-shadow(0 0 20px var(--glow));
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+        }
+
+        .site-name {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            background: linear-gradient(to bottom, #fff 30%, var(--main) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .description-box {
+            background: rgba(var(--main), 0.1);
+            border-left: 4px solid var(--main);
+            padding: 10px 25px;
+            display: inline-block;
+            margin-bottom: 40px;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .typewriter-text {
+            font-size: 1.1rem;
+            color: #ddd;
+            min-height: 1.5rem;
+        }
+
+        /* Futuristic Buttons */
+        .btn-group-custom {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cyber-btn {
+            position: relative;
+            padding: 18px 45px;
+            background: transparent;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border: none;
+            cursor: pointer;
+            transition: 0.4s;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-radius: 15px;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn-login {
+            background: var(--main);
+            box-shadow: 0 0 20px var(--glow);
+        }
+
+        .btn-shop {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .cyber-btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            color: #fff;
+        }
+
+        .btn-login:hover {
+            box-shadow: 0 0 40px var(--main);
+        }
+
+        .btn-shop:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--main);
+        }
+
+        .hot-badge-product {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            width: 60px !important;
+            max-width: 60px !important;
+            height: auto !important;
+            z-index: 5;
+            pointer-events: none;
+        }
+
+        .btn-icon {
+            font-size: 1.4rem;
+        }
+
+        /* Particles Layer */
+        #particles-js {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        /* AOS Fallback: If JS fails or AOS doesn't load, show content after 3s */
+        .aos-fallback [data-aos],
+        body:not(.aos-initialized) [data-aos] {
+            opacity: 1 !important;
+            transform: none !important;
+            transition: none !important;
+        }
+
+        @media (max-width: 768px) {
+            .site-name { font-size: 2.2rem; }
+            .logo-img { width: 160px; }
+            .glass-card { padding: 40px 20px; border-radius: 30px; }
+            .cyber-btn { width: 100%; justify-content: center; }
+        }
+
+        /* Transparent SweetAlert2 */
+        .swal2-popup {
+            background: rgba(20, 20, 20, 0.6) !important;
+            backdrop-filter: blur(15px) !important;
+            -webkit-backdrop-filter: blur(15px) !important;
+            border: 1px solid rgba(255, 255, 255, 0.1) !important;
+            border-radius: 25px !important;
+            color: #fff !important;
+        }
+        .swal2-title, .swal2-html-container {
+            color: #fff !important;
+        }
+        .swal2-confirm {
+            background-color: var(--main) !important;
+            box-shadow: 0 0 15px var(--glow) !important;
+        }
+    </style>
+<script>
+            window.SITE_MUSIC_CONFIG = {
+                enabled: true,
+                url: "https:\/\/www.youtube.com\/watch?v=SnNfD0xu-3g&list=RDSnNfD0xu-3g&start_radio=1"            };
+            console.log('PHP Music URL Source (Home):', {"tst":"https:\/\/www.youtube.com\/watch?v=SnNfD0xu-3g&list=RDSnNfD0xu-3g&start_radio=1","config":"not set","status":"on","final":"https:\/\/www.youtube.com\/watch?v=SnNfD0xu-3g&list=RDSnNfD0xu-3g&start_radio=1"});
+        </script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css"/>
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'th',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <style>
+        #lang-list::-webkit-scrollbar { width: 5px; }
+        #lang-list::-webkit-scrollbar-track { background: transparent; }
+        #lang-list::-webkit-scrollbar-thumb { background: var(--main); border-radius: 10px; }
+        
+        .lang-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: #333;
+            text-decoration: none;
+        }
+        .lang-item:hover {
+            background: rgba(0, 0, 0, 0.05);
+            color: var(--main);
+        }
+        
+        /* Hide Google Translate Banner Completely */
+        iframe.skiptranslate, .goog-te-banner-frame.skiptranslate, #goog-gt-tt, .goog-te-balloon-frame { 
+            display: none !important; 
+            visibility: hidden !important;
+        }
+        body { top: 0px !important; position: static !important; }
+        .goog-logo-link { display: none !important; }
+        .goog-te-gadget { color: transparent !important; font-size: 0 !important; }
+        .goog-te-gadget .goog-te-combo { display: none !important; }
+        .goog-tooltip { display: none !important; }
+        .goog-tooltip:hover { display: none !important; }
+        .goog-text-highlight { background-color: transparent !important; box-shadow: none !important; }
+    </style>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const languages = [
+                { code: 'th', name: 'Thai', flag: 'th' },
+                { code: 'en', name: 'English', flag: 'us' },
+                { code: 'zh-CN', name: 'Chinese', flag: 'cn' },
+                { code: 'ja', name: 'Japanese', flag: 'jp' },
+                { code: 'ko', name: 'Korean', flag: 'kr' },
+                { code: 'fr', name: 'French', flag: 'fr' },
+                { code: 'de', name: 'German', flag: 'de' },
+                { code: 'ru', name: 'Russian', flag: 'ru' },
+                { code: 'es', name: 'Spanish', flag: 'es' },
+                { code: 'it', name: 'Italian', flag: 'it' },
+                { code: 'pt', name: 'Portuguese', flag: 'pt' },
+                { code: 'vi', name: 'Vietnamese', flag: 'vn' },
+                { code: 'lo', name: 'Lao', flag: 'la' },
+                { code: 'my', name: 'Burmese', flag: 'mm' },
+                { code: 'km', name: 'Khmer', flag: 'kh' },
+                { code: 'id', name: 'Indonesian', flag: 'id' },
+                { code: 'ms', name: 'Malay', flag: 'my' }
+            ];
+
+            const langList = document.getElementById('lang-list');
+            const langSearch = document.getElementById('lang-search');
+            const currentFlag = document.getElementById('current-lang-flag');
+            const currentName = document.getElementById('current-lang-name');
+
+            function renderLanguages(filter = '') {
+                langList.innerHTML = '';
+                const filtered = languages.filter(l => 
+                    l.name.toLowerCase().includes(filter.toLowerCase())
+                );
+
+                filtered.forEach(lang => {
+                    const div = document.createElement('div');
+                    div.className = 'lang-item';
+                    div.innerHTML = `
+                        <span class="fi fi-${lang.flag}"></span>
+                        <span style="font-size: 0.9rem;">${lang.name}</span>
+                    `;
+                    div.onclick = () => selectLanguage(lang);
+                    langList.appendChild(div);
+                });
+            }
+
+            function selectLanguage(lang) {
+                currentFlag.className = `fi fi-${lang.flag}`;
+                currentName.textContent = lang.name;
+                const select = document.querySelector('.goog-te-combo');
+                if (select) {
+                    select.value = lang.code;
+                    select.dispatchEvent(new Event('change'));
+                }
+                localStorage.setItem('selected-lang', JSON.stringify(lang));
+            }
+
+            langSearch.addEventListener('input', (e) => renderLanguages(e.target.value));
+            renderLanguages();
+
+            const savedLang = localStorage.getItem('selected-lang');
+            if (savedLang) {
+                const lang = JSON.parse(savedLang);
+                setTimeout(() => selectLanguage(lang), 1000);
+            } else {
+                selectLanguage(languages[0]);
+            }
+        });
+    </script>
+</head>
+<body data-theme="light">
+    <div class="d-flex align-items-center" style="position: fixed; top: 15px; left: 15px; z-index: 1032;">
+         <a href="?page=home" class="corner-logo-box me-2" style="position: static;">
+              <img src="https://img5.pic.in.th/file/secure-sv1/-1-Photoroom2aca0a77a4e6d5bc.png" alt="LYNEXILS WEBSITE" class="corner-logo-img">
+          </a>
+          <!-- Custom Language Selector (Home) -->
+          <div class="dropdown" id="custom-lang-selector">
+              <button class="btn btn-sm rounded-pill d-flex align-items-center gap-2 px-3 py-2" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="background: rgba(255, 255, 255, 0.1); color: #fff; border: 1px solid var(--main); transition: all 0.3s ease; backdrop-filter: blur(10px);">
+                  <span id="current-lang-flag" class="fi fi-th"></span>
+                  <span id="current-lang-name" style="font-size: 0.85rem; font-weight: 600;">English</span>
+                  <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem;"></i>
+              </button>
+              <div class="dropdown-menu shadow-lg border-0 p-2" style="border-radius: 15px; width: 280px; max-height: 400px; overflow: hidden; background-color: #ffffff !important; opacity: 1 !important; backdrop-filter: none !important;">
+                  <div class="d-flex flex-column" style="height: 100%;">
+                      <div class="px-2 pb-2">
+                          <div class="input-group input-group-sm">
+                              <span class="input-group-text bg-transparent border-end-0 border-secondary"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
+                              <input type="text" id="lang-search" class="form-control border-start-0 border-secondary bg-transparent text-dark ps-0" placeholder="Search language..." style="border-radius: 0 10px 10px 0; font-size: 0.85rem; outline: none !important; box-shadow: none !important;">
+                          </div>
+                      </div>
+                      <div id="lang-list" class="flex-grow-1 overflow-auto px-1" style="max-height: 250px;">
+                          <!-- Languages will be injected here -->
+                      </div>
+                  </div>
+              </div>
+          </div>
+          <div id="google_translate_element" style="display: none;"></div>
+     </div>
+    <div class="bg-mesh"></div>
+    <div id="particles-js" style="display: none;"></div>
+
+    <main class="hero-container">
+        <div class="glass-card" data-aos="zoom-in" data-aos-duration="1000">
+            <div class="logo-wrapper">
+                <img src="https://img5.pic.in.th/file/secure-sv1/-1-Photoroom2aca0a77a4e6d5bc.png" class="logo-img" alt="Logo">
+            </div>
+            
+            <h1 class="site-name">LYNEXILS WEBSITE</h1>
+            
+            <div class="description-box" data-aos="fade-up" data-aos-delay="400">
+                <div class="typewriter-text" id="typewriter"></div>
+            </div>
+
+            <div class="btn-group-custom" data-aos="fade-up" data-aos-delay="600">
+                <a href="?page=login" class="cyber-btn btn-login">
+                    <i class="fa-solid fa-bolt btn-icon"></i>
+                    <span>เข้าสู่ระบบ</span>
+                </a>
+                <a href="?page=home" class="cyber-btn btn-shop">
+                    <i class="fa-solid fa-shop btn-icon"></i>
+                    <span>เริ่มต้นเช่าเว็บไซต์</span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+        // AOS Fallback Timer
+        setTimeout(function() {
+            if (!document.body.classList.contains('aos-initialized')) {
+                document.body.classList.add('aos-fallback');
+                console.log('AOS Fallback Activated');
+            }
+        }, 3000);
+
+        try {
+            AOS.init({
+                once: true,
+                duration: 1000,
+                offset: 0,
+                startEvent: 'DOMContentLoaded'
+            });
+            document.body.classList.add('aos-initialized');
+        } catch (e) {
+            console.error('AOS Init Error:', e);
+            document.body.classList.add('aos-fallback');
+        }
+
+        // Typewriter Effect
+        const text = "LYNEXILS \u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23\u0e1b\u0e25\u0e48\u0e2d\u0e22\u0e40\u0e0a\u0e48\u0e32\u0e40\u0e27\u0e47\u0e1a\u0e44\u0e0b\u0e15\u0e4c\u0e23\u0e32\u0e04\u0e32\u0e16\u0e39\u0e01 \u0e40\u0e23\u0e34\u0e48\u0e21\u0e15\u0e49\u0e19\u0e40\u0e40\u0e04\u0e48 29 \u0e1a\u0e32\u0e17!!";
+        const typewriterElement = document.getElementById('typewriter');
+        let index = 0;
+
+        function type() {
+            if (index < text.length) {
+                typewriterElement.textContent += text.charAt(index);
+                index++;
+                setTimeout(type, 50);
+            }
+        }
+        setTimeout(type, 1000);
+
+        // Particles Configuration
+        particlesJS('particles-js', {
+            "particles": {
+                "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                "color": { "value": "#007bff" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.3, "random": true },
+                "size": { "value": 3, "random": true },
+                "line_linked": { "enable": true, "distance": 150, "color": "#007bff", "opacity": 0.2, "width": 1 },
+                "move": { "enable": true, "speed": 2, "direction": "none", "random": true, "straight": false, "out_mode": "out", "bounce": false }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": { "onhover": { "enable": true, "mode": "grab" }, "onclick": { "enable": true, "mode": "push" }, "resize": true }
+            },
+            "retina_detect": true
+        });
+    </script>
+    <!-- Jopa Music Controller HTML -->
+        <div id="jopa-music-root" class="jopa-music-container">
+        <div class="jopa-music-card">
+            <button class="jopa-music-close" id="music-close-btn" type="button"><i class="fa-solid fa-xmark"></i></button>
+            <div class="jopa-music-disk"></div>
+            <div class="jopa-music-info">
+                <div class="jopa-music-title" id="music-title">กำลังโหลด...</div>
+                <div class="jopa-music-status" id="music-status">Ready</div>
+            </div>
+            <div class="jopa-music-controls">
+                <button class="jopa-music-btn" id="music-prev" title="เพลงก่อนหน้า"><i class="fa-solid fa-backward-step"></i></button>
+                <button class="jopa-music-btn play-pause" id="music-play-btn" title="เล่น/หยุด"><i class="fa-solid fa-play" id="music-play-icon"></i></button>
+                <button class="jopa-music-btn" id="music-next" title="เพลงถัดไป"><i class="fa-solid fa-forward-step"></i></button>
+                <div class="jopa-music-volume-wrap">
+                    <button class="jopa-music-btn" id="music-mute-btn"><i class="fa-solid fa-volume-high" id="music-mute-icon"></i></button>
+                    <div class="jopa-music-volume-slider">
+                        <input type="range" id="music-volume" min="0" max="100" value="50">
+                    </div>
+                </div>
+            </div>
+            <div class="jopa-music-toggle" id="music-minimize" title="ย่อ/ขยาย">
+                <i class="fa-solid fa-minus" id="minimize-icon"></i>
+            </div>
+        </div>
+    </div>
+    <div id="jopa-music-open" class="jopa-music-open">
+        <button class="jopa-music-open-btn" id="music-open-btn" type="button">
+            <span class="jopa-music-open-icon"><i class="fa-solid fa-music"></i></span>
+        </button>
+    </div>
+
+    <script>
+        (function() {
+            var cfg = window.SITE_MUSIC_CONFIG || {};
+            console.log('Jopa Music Config (Home):', cfg);
+            var rawUrlValue = (typeof cfg.url === 'string') ? cfg.url : (Array.isArray(cfg.url) ? cfg.url.join('\n') : '');
+            
+            function buildPlaylist(str) {
+                var list = [];
+                if (!str) return list;
+                str.split(/\r?\n/).forEach(function(line) {
+                    var raw = line.trim();
+                    if (raw && raw !== '#') list.push(raw);
+                });
+                return list;
+            }
+
+            var playlist = buildPlaylist(rawUrlValue);
+            console.log('Jopa Music Playlist (Home):', playlist);
+            var enabled = !!cfg.enabled;
+            var hasUrl = playlist.length > 0;
+            console.log('Jopa Music Status (Home):', { enabled: enabled, hasUrl: hasUrl });
+            var stateKey = 'jopa_music_state_v2';
+            var state = JSON.parse(sessionStorage.getItem(stateKey) || '{"isPlaying":false, "index":0, "position":0, "minimized":false, "volume":0.5, "muted":false, "hidden":false}');
+            if (typeof state.hidden !== 'boolean') state.hidden = false;
+
+            var elements = {
+                root: document.getElementById('jopa-music-root'),
+                card: document.querySelector('.jopa-music-card'),
+                disk: document.querySelector('.jopa-music-disk'),
+                title: document.getElementById('music-title'),
+                status: document.getElementById('music-status'),
+                playBtn: document.getElementById('music-play-btn'),
+                playIcon: document.getElementById('music-play-icon'),
+                prevBtn: document.getElementById('music-prev'),
+                nextBtn: document.getElementById('music-next'),
+                muteBtn: document.getElementById('music-mute-btn'),
+                muteIcon: document.getElementById('music-mute-icon'),
+                volume: document.getElementById('music-volume'),
+                minimize: document.getElementById('music-minimize'),
+                minIcon: document.getElementById('minimize-icon'),
+                closeBtn: document.getElementById('music-close-btn'),
+                openWrap: document.getElementById('jopa-music-open'),
+                openBtn: document.getElementById('music-open-btn')
+            };
+
+            if (!elements.root) {
+                console.error('Jopa Music Error (Home): Root element not found');
+                return;
+            }
+            if (!enabled || !hasUrl) {
+                console.warn('Jopa Music Hidden (Home):', { enabled: enabled, hasUrl: hasUrl });
+                elements.root.style.display = 'none';
+                if (elements.openWrap) elements.openWrap.style.display = 'none';
+                return;
+            }
+            console.log('Jopa Music Initializing (Home)...');
+            // ... (rest of the script)
+
+            var audio = null;
+            var ytPlayer = null;
+            var ytReady = false;
+            var currentIndex = state.index < playlist.length ? state.index : 0;
+
+            function saveState() {
+                sessionStorage.setItem(stateKey, JSON.stringify(state));
+            }
+            function syncPosition() {
+                if (audio) state.position = audio.currentTime;
+                else if (ytPlayer && ytReady) state.position = ytPlayer.getCurrentTime();
+                saveState();
+            }
+
+            function isYoutubeUrl(url) {
+                return /youtube\.com\/watch|youtu\.be\//i.test(url);
+            }
+
+            function parseYoutubeId(url) {
+                try {
+                    if (url.indexOf('youtu.be/') !== -1) return url.split('youtu.be/')[1].split(/[?&]/)[0];
+                    if (url.indexOf('watch?v=') !== -1) return url.split('watch?v=')[1].split(/[?&]/)[0];
+                } catch(e) {}
+                return null;
+            }
+
+            function formatTitle(url) {
+                try {
+                    if (isYoutubeUrl(url)) return 'YouTube Track #' + (currentIndex + 1);
+                    var parts = new URL(url).pathname.split('/');
+                    var name = parts[parts.length - 1] || 'Track ' + (currentIndex + 1);
+                    return decodeURIComponent(name).replace(/\.[^/.]+$/, "");
+                } catch(e) { return 'Track ' + (currentIndex + 1); }
+            }
+
+            function updateUI() {
+                var url = playlist[currentIndex];
+                elements.title.textContent = formatTitle(url);
+                elements.root.classList.toggle('playing', state.isPlaying);
+                elements.playIcon.className = state.isPlaying ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+                elements.root.classList.toggle('minimized', state.minimized);
+                elements.root.classList.toggle('music-hidden', state.hidden);
+                if (elements.openWrap) {
+                    elements.openWrap.classList.toggle('show', state.hidden);
+                }
+                
+                if (state.minimized) {
+                    elements.root.setAttribute('title', 'คลิกเพื่อขยายเมนูเพลง');
+                } else {
+                    elements.root.removeAttribute('title');
+                    elements.minIcon.className = 'fa-solid fa-minus';
+                }
+                
+                elements.status.textContent = state.isPlaying ? 'Now Playing' : 'Paused';
+                
+                // Update Disk Cover
+                var coverUrl = 'https://cdn-icons-png.flaticon.com/512/3844/3844724.png'; // Default
+                if (isYoutubeUrl(url)) {
+                    var vid = parseYoutubeId(url);
+                    if (vid) coverUrl = 'https://img.youtube.com/vi/' + vid + '/mqdefault.jpg';
+                    
+                    fetch('https://www.youtube.com/oembed?url=' + encodeURIComponent(url) + '&format=json')
+                        .then(res => res.json())
+                        .then(data => { 
+                            if(data.title) elements.title.textContent = data.title;
+                            if(data.thumbnail_url) elements.disk.style.backgroundImage = 'url(' + data.thumbnail_url + ')';
+                        })
+                        .catch(() => {});
+                }
+                elements.disk.style.backgroundImage = 'url(' + coverUrl + ')';
+
+                // Sync Volume Slider
+                if (elements.volume) elements.volume.value = state.volume * 100;
+                elements.muteIcon.className = state.muted ? 'fa-solid fa-volume-xmark' : 'fa-solid fa-volume-high';
+            }
+
+            function initAudio() {
+                var url = playlist[currentIndex];
+                if (isYoutubeUrl(url)) {
+                    if (audio) { audio.pause(); audio = null; }
+                    initYoutube(url);
+                } else {
+                    if (ytPlayer) { try { ytPlayer.pauseVideo(); } catch(e){} }
+                    if (!audio) {
+                        audio = new Audio();
+                        audio.addEventListener('ended', nextTrack);
+                        audio.addEventListener('play', () => { state.isPlaying = true; updateUI(); saveState(); });
+                        audio.addEventListener('pause', () => { state.isPlaying = false; updateUI(); saveState(); });
+                    }
+                    audio.src = url;
+                    audio.volume = state.muted ? 0 : state.volume;
+                    audio.currentTime = state.position || 0;
+                    if (state.isPlaying) audio.play().catch(() => { state.isPlaying = false; updateUI(); });
+                }
+                updateUI();
+            }
+
+            function initYoutube(url) {
+                var videoId = parseYoutubeId(url);
+                if (!videoId) return;
+                if (window.YT && YT.Player) {
+                    createYTPlayer(videoId);
+                } else {
+                    var tag = document.createElement('script');
+                    tag.src = "https://www.youtube.com/iframe_api";
+                    document.head.appendChild(tag);
+                    window.onYouTubeIframeAPIReady = () => createYTPlayer(videoId);
+                }
+            }
+
+            function createYTPlayer(videoId) {
+                if (ytPlayer) {
+                    if (state.isPlaying) {
+                        ytPlayer.loadVideoById(videoId);
+                    } else {
+                        ytPlayer.cueVideoById(videoId);
+                    }
+                    return;
+                }
+                var container = document.createElement('div');
+                container.id = 'jopa-yt-player';
+                container.style.display = 'none';
+                document.body.appendChild(container);
+                ytPlayer = new YT.Player('jopa-yt-player', {
+                    height: '0', width: '0', videoId: videoId,
+                    playerVars: { 'autoplay': state.isPlaying ? 1 : 0, 'controls': 0 },
+                    events: {
+                        onReady: (e) => {
+                            ytReady = true;
+                            e.target.setVolume(state.muted ? 0 : state.volume * 100);
+                            if (state.position) e.target.seekTo(state.position);
+                            if (state.isPlaying) e.target.playVideo();
+                        },
+                        onStateChange: (e) => {
+                            if (e.data === YT.PlayerState.ENDED) nextTrack();
+                            if (e.data === YT.PlayerState.PLAYING) { state.isPlaying = true; updateUI(); saveState(); }
+                            if (e.data === YT.PlayerState.PAUSED) { state.isPlaying = false; updateUI(); saveState(); }
+                        }
+                    }
+                });
+            }
+
+            function togglePlay() {
+                state.isPlaying = !state.isPlaying;
+                if (audio) {
+                    state.isPlaying ? audio.play() : audio.pause();
+                } else if (ytPlayer && ytReady) {
+                    state.isPlaying ? ytPlayer.playVideo() : ytPlayer.pauseVideo();
+                }
+                updateUI();
+                saveState();
+            }
+
+            function stopPlayback() {
+                state.isPlaying = false;
+                if (audio) {
+                    audio.pause();
+                } else if (ytPlayer && ytReady) {
+                    ytPlayer.pauseVideo();
+                }
+                updateUI();
+                saveState();
+            }
+
+            function nextTrack() {
+                currentIndex = (currentIndex + 1) % playlist.length;
+                state.index = currentIndex;
+                state.position = 0;
+                initAudio();
+                saveState();
+            }
+
+            function prevTrack() {
+                currentIndex = (currentIndex - 1 + playlist.length) % playlist.length;
+                state.index = currentIndex;
+                state.position = 0;
+                initAudio();
+                saveState();
+            }
+
+            elements.playBtn.onclick = (e) => { e.stopPropagation(); togglePlay(); };
+            elements.nextBtn.onclick = (e) => { e.stopPropagation(); nextTrack(); };
+            elements.prevBtn.onclick = (e) => { e.stopPropagation(); prevTrack(); };
+            elements.root.onclick = () => {
+                if (state.minimized) {
+                    state.minimized = false;
+                    updateUI();
+                    saveState();
+                }
+            };
+            if (elements.closeBtn) {
+                elements.closeBtn.onclick = (e) => {
+                    e.stopPropagation();
+                    state.hidden = true;
+                    updateUI();
+                    saveState();
+                };
+            }
+            if (elements.openBtn) {
+                elements.openBtn.onclick = (e) => {
+                    e.stopPropagation();
+                    state.hidden = false;
+                    state.minimized = false;
+                    updateUI();
+                    saveState();
+                };
+            }
+            elements.minimize.onclick = (e) => {
+                e.stopPropagation();
+                state.minimized = !state.minimized;
+                if (state.minimized) {
+                    stopPlayback();
+                } else {
+                    updateUI();
+                    saveState();
+                }
+            };
+            elements.muteBtn.onclick = (e) => {
+                e.stopPropagation();
+                state.muted = !state.muted;
+                if (audio) audio.volume = state.muted ? 0 : state.volume;
+                if (ytPlayer && ytReady) ytPlayer.setVolume(state.muted ? 0 : state.volume * 100);
+                elements.muteIcon.className = state.muted ? 'fa-solid fa-volume-xmark' : 'fa-solid fa-volume-high';
+                saveState();
+            };
+            elements.volume.onclick = (e) => e.stopPropagation();
+            elements.volume.oninput = (e) => {
+                e.stopPropagation();
+                state.volume = e.target.value / 100;
+                state.muted = state.volume === 0;
+                if (audio) audio.volume = state.volume;
+                if (ytPlayer && ytReady) ytPlayer.setVolume(e.target.value);
+                saveState();
+            };
+
+            // Sync interval for position
+            setInterval(() => {
+                if (state.isPlaying) {
+                    if (audio) state.position = audio.currentTime;
+                    else if (ytPlayer && ytReady) state.position = ytPlayer.getCurrentTime();
+                    saveState();
+                }
+            }, 2000);
+            window.addEventListener('beforeunload', syncPosition);
+            document.addEventListener('visibilitychange', () => {
+                if (document.visibilityState === 'hidden') syncPosition();
+            });
+
+            initAudio();
+        })();
+    </script>
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"d614153bfa834477a9f143e320b3cee0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
